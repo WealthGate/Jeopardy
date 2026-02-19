@@ -1,0 +1,21 @@
+﻿generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./quizboard.db"
+}
+
+model SavedGame {
+  id        String   @id
+  title     String
+  updatedAt DateTime @updatedAt
+  payload   String
+}
+
+model ThemeSetting {
+  id      String @id @default("theme")
+  payload String
+}
+

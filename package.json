@@ -1,0 +1,22 @@
+{
+  "name": "custom-quiz-board",
+  "private": true,
+  "version": "0.1.0",
+  "description": "White-label cross-platform quiz board desktop app",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @quiz/desktop-electron",
+    "build": "npm run build -ws",
+    "dist": "npm run dist -w @quiz/desktop-electron",
+    "typecheck": "npm run typecheck -ws",
+    "convert:csv": "tsx scripts/csv-to-pack.ts"
+  },
+  "devDependencies": {
+    "electron": "34.0.2",
+    "tsx": "^4.19.2"
+  }
+}
+

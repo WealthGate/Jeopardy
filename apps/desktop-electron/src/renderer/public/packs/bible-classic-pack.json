@@ -1,0 +1,546 @@
+﻿{
+    "meta":  {
+                 "title":  "Bible Challenge Night",
+                 "organization":  "Youth Fellowship",
+                 "logoPath":  null,
+                 "rulesPreset":  "standard",
+                 "createdAt":  "2026-02-16T15:41:42.5590337-04:00"
+             },
+    "settings":  {
+                     "teams":  [
+                                   {
+                                       "id":  "t1",
+                                       "name":  "Team A"
+                                   },
+                                   {
+                                       "id":  "t2",
+                                       "name":  "Team B"
+                                   },
+                                   {
+                                       "id":  "t3",
+                                       "name":  "Team C"
+                                   }
+                               ],
+                     "round1":  {
+                                    "categories":  6,
+                                    "rows":  5,
+                                    "values":  [
+                                                   200,
+                                                   400,
+                                                   600,
+                                                   800,
+                                                   1000
+                                               ],
+                                    "dailyDoubles":  1
+                                },
+                     "round2":  {
+                                    "categories":  6,
+                                    "rows":  5,
+                                    "values":  [
+                                                   400,
+                                                   800,
+                                                   1200,
+                                                   1600,
+                                                   2000
+                                               ],
+                                    "dailyDoubles":  2
+                                },
+                     "final":  {
+                                   "enabled":  true
+                               },
+                     "strictQuestionForm":  true
+                 },
+    "rounds":  {
+                   "round1":  [
+                                  {
+                                      "category":  "ROUND1 CAT 1",
+                                      "clues":  [
+                                                    {
+                                                        "value":  200,
+                                                        "clue":  "Bible clue 1",
+                                                        "response":  "What is Bible response 1?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 2",
+                                                        "response":  "What is Bible response 2?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  600,
+                                                        "clue":  "Bible clue 3",
+                                                        "response":  "What is Bible response 3?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 4",
+                                                        "response":  "What is Bible response 4?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1000,
+                                                        "clue":  "Bible clue 5",
+                                                        "response":  "What is Bible response 5?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND1 CAT 2",
+                                      "clues":  [
+                                                    {
+                                                        "value":  200,
+                                                        "clue":  "Bible clue 6",
+                                                        "response":  "What is Bible response 6?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 7",
+                                                        "response":  "What is Bible response 7?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  600,
+                                                        "clue":  "Bible clue 8",
+                                                        "response":  "What is Bible response 8?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 9",
+                                                        "response":  "What is Bible response 9?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1000,
+                                                        "clue":  "Bible clue 10",
+                                                        "response":  "What is Bible response 10?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND1 CAT 3",
+                                      "clues":  [
+                                                    {
+                                                        "value":  200,
+                                                        "clue":  "Bible clue 11",
+                                                        "response":  "What is Bible response 11?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 12",
+                                                        "response":  "What is Bible response 12?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  600,
+                                                        "clue":  "Bible clue 13",
+                                                        "response":  "What is Bible response 13?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 14",
+                                                        "response":  "What is Bible response 14?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1000,
+                                                        "clue":  "Bible clue 15",
+                                                        "response":  "What is Bible response 15?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND1 CAT 4",
+                                      "clues":  [
+                                                    {
+                                                        "value":  200,
+                                                        "clue":  "Bible clue 16",
+                                                        "response":  "What is Bible response 16?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 17",
+                                                        "response":  "What is Bible response 17?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  600,
+                                                        "clue":  "Bible clue 18",
+                                                        "response":  "What is Bible response 18?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 19",
+                                                        "response":  "What is Bible response 19?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1000,
+                                                        "clue":  "Bible clue 20",
+                                                        "response":  "What is Bible response 20?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND1 CAT 5",
+                                      "clues":  [
+                                                    {
+                                                        "value":  200,
+                                                        "clue":  "Bible clue 21",
+                                                        "response":  "What is Bible response 21?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 22",
+                                                        "response":  "What is Bible response 22?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  600,
+                                                        "clue":  "Bible clue 23",
+                                                        "response":  "What is Bible response 23?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 24",
+                                                        "response":  "What is Bible response 24?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1000,
+                                                        "clue":  "Bible clue 25",
+                                                        "response":  "What is Bible response 25?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND1 CAT 6",
+                                      "clues":  [
+                                                    {
+                                                        "value":  200,
+                                                        "clue":  "Bible clue 26",
+                                                        "response":  "What is Bible response 26?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 27",
+                                                        "response":  "What is Bible response 27?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  600,
+                                                        "clue":  "Bible clue 28",
+                                                        "response":  "What is Bible response 28?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 29",
+                                                        "response":  "What is Bible response 29?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1000,
+                                                        "clue":  "Bible clue 30",
+                                                        "response":  "What is Bible response 30?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  }
+                              ],
+                   "round2":  [
+                                  {
+                                      "category":  "ROUND2 CAT 1",
+                                      "clues":  [
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 31",
+                                                        "response":  "What is Bible response 31?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 32",
+                                                        "response":  "What is Bible response 32?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1200,
+                                                        "clue":  "Bible clue 33",
+                                                        "response":  "What is Bible response 33?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1600,
+                                                        "clue":  "Bible clue 34",
+                                                        "response":  "What is Bible response 34?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  2000,
+                                                        "clue":  "Bible clue 35",
+                                                        "response":  "What is Bible response 35?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND2 CAT 2",
+                                      "clues":  [
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 36",
+                                                        "response":  "What is Bible response 36?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 37",
+                                                        "response":  "What is Bible response 37?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1200,
+                                                        "clue":  "Bible clue 38",
+                                                        "response":  "What is Bible response 38?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1600,
+                                                        "clue":  "Bible clue 39",
+                                                        "response":  "What is Bible response 39?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  2000,
+                                                        "clue":  "Bible clue 40",
+                                                        "response":  "What is Bible response 40?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND2 CAT 3",
+                                      "clues":  [
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 41",
+                                                        "response":  "What is Bible response 41?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 42",
+                                                        "response":  "What is Bible response 42?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1200,
+                                                        "clue":  "Bible clue 43",
+                                                        "response":  "What is Bible response 43?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1600,
+                                                        "clue":  "Bible clue 44",
+                                                        "response":  "What is Bible response 44?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  2000,
+                                                        "clue":  "Bible clue 45",
+                                                        "response":  "What is Bible response 45?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND2 CAT 4",
+                                      "clues":  [
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 46",
+                                                        "response":  "What is Bible response 46?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 47",
+                                                        "response":  "What is Bible response 47?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1200,
+                                                        "clue":  "Bible clue 48",
+                                                        "response":  "What is Bible response 48?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1600,
+                                                        "clue":  "Bible clue 49",
+                                                        "response":  "What is Bible response 49?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  2000,
+                                                        "clue":  "Bible clue 50",
+                                                        "response":  "What is Bible response 50?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND2 CAT 5",
+                                      "clues":  [
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 51",
+                                                        "response":  "What is Bible response 51?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 52",
+                                                        "response":  "What is Bible response 52?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1200,
+                                                        "clue":  "Bible clue 53",
+                                                        "response":  "What is Bible response 53?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1600,
+                                                        "clue":  "Bible clue 54",
+                                                        "response":  "What is Bible response 54?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  2000,
+                                                        "clue":  "Bible clue 55",
+                                                        "response":  "What is Bible response 55?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  },
+                                  {
+                                      "category":  "ROUND2 CAT 6",
+                                      "clues":  [
+                                                    {
+                                                        "value":  400,
+                                                        "clue":  "Bible clue 56",
+                                                        "response":  "What is Bible response 56?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  800,
+                                                        "clue":  "Bible clue 57",
+                                                        "response":  "What is Bible response 57?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1200,
+                                                        "clue":  "Bible clue 58",
+                                                        "response":  "What is Bible response 58?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  1600,
+                                                        "clue":  "Bible clue 59",
+                                                        "response":  "What is Bible response 59?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    },
+                                                    {
+                                                        "value":  2000,
+                                                        "clue":  "Bible clue 60",
+                                                        "response":  "What is Bible response 60?",
+                                                        "notes":  "",
+                                                        "media":  null
+                                                    }
+                                                ]
+                                  }
+                              ],
+                   "final":  {
+                                 "category":  "FINAL BIBLE",
+                                 "clue":  "This apostle wrote most New Testament letters.",
+                                 "response":  "Who is Paul?",
+                                 "notes":  ""
+                             }
+               }
+}
+
